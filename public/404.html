@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <script>
+    // Redirect all 404s back to index.html for SPA routing
+    var path = window.location.pathname.replace("/food-poll-manager", "") || "/";
+    window.location.replace(
+      window.location.origin + "/food-poll-manager/?redirect=" + encodeURIComponent(path)
+    );
+  </script>
+</head>
+</html>
